@@ -1,28 +1,10 @@
 # Commercial Operations & Financial Reporting Dashboard
 
-> Portfolio project simulating the work of a **Commercial Operations Specialist** supporting a regional consulting practice (Visa Consulting & Analytics — Nordics, Baltics, France, Belgium, Luxembourg).
+> Portfolio project simulating the work of a **Commercial Operations Specialist** supporting a regional consulting practice and analytics practice across Europe
 
 ## 📌 Overview
 
 A simulated portfolio of **120 consulting engagements**, **10 European markets**, **5 client segments** and **€36M+ expected revenue** for FY2025. The workbook delivers the operational deliverables a junior commercial-ops / business-analyst role is expected to own: dashboards, financial reporting, pipeline tracking, data-quality governance, and an automation backlog.
-
-## 🗂️ Repository Structure
-
-```
-.
-├── README.md
-├── data/
-│   └── projects_dataset.csv          # 120-row simulated dataset
-├── workbook/
-│   └── Commercial_Operations_Dashboard.xlsx
-├── docs/
-│   ├── executive_summary.md
-│   ├── governance_playbook.md
-│   ├── automation_backlog.md
-│   └── insights.md
-└── sql/
-    └── example_queries.sql
-```
 
 ## 📊 What's in the workbook
 
