@@ -1,6 +1,7 @@
 # Commercial Operations & Financial Reporting Dashboard
 
-> Portfolio project simulating the work of a **Commercial Operations Specialist** supporting a regional consulting practice and analytics practice across Europe
+> Portfolio project simulating the work of a **a  performance reporting system** tracking revenue, cost structure, operating margin, and KPIs supporting a regional consulting practice and analytics practice across Europe
+> 
 
 ## 📌 Overview
 
