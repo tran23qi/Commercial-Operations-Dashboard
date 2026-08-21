@@ -38,10 +38,10 @@ Excel · Power Query · Power BI (concept) · Power Automate (concept) · SQL ·
 
 ## 🚀 How to use
 
-1. Open `workbook/Commercial_Operations_Dashboard.xlsx`.
+1. Open `Commercial_Operations_Dashboard.xlsx`.
 2. Start at the **Cover** sheet, then explore the dashboards.
 3. All sheets read from **Dataset** via `SUMIFS` / `COUNTIFS` — change a value and the views recalculate.
 
 ## 📝 License
 
-Sample/illustrative project. No real Visa data is used.
+Sample/illustrative project. No real data is used.
