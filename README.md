@@ -1,7 +1,8 @@
 # Commercial Operations & Financial Reporting Dashboard
 
 > Portfolio project simulating the work of a **a  performance reporting system** tracking revenue, cost structure, operating margin, and KPIs supporting a regional consulting practice and analytics practice across Europe
-> 
+>
+**[⬇ Download the workbook (.xlsx, 63 KB)](https://github.com/tran23qi/Commercial-Operations-Dashboard/raw/main/Commercial_Operations_Dashboard.xlsx)**
 
 ## 📌 Overview
 
@@ -38,7 +39,7 @@ Excel · Power Query · Power BI (concept) · Power Automate (concept) · SQL ·
 
 ## 🚀 How to use
 
-1. Open `Commercial_Operations_Dashboard.xlsx`.
+1. [Download the workbook](https://github.com/tran23qi/Commercial-Operations-Dashboard/raw/main/Commercial_Operations_Dashboard.xlsx) (.xlsx, 63 KB)..
 2. Start at the **Cover** sheet, then explore the dashboards.
 3. All sheets read from **Dataset** via `SUMIFS` / `COUNTIFS` — change a value and the views recalculate.
 
