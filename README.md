@@ -1,48 +1,49 @@
-# Commercial Operations & Financial Reporting Dashboard
+# 📊 Commercial Operations & Financial Reporting Dashboard
 
-> Portfolio project simulating the work of a **a  performance reporting system** tracking revenue, cost structure, operating margin, and KPIs supporting a regional consulting practice and analytics practice across Europe
->
-**[⬇ Download the workbook (.xlsx, 63 KB)](https://github.com/tran23qi/Commercial-Operations-Dashboard/raw/main/Commercial_Operations_Dashboard.xlsx)**
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power Query](https://img.shields.io/badge/Power_Query-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-## 📌 Overview
+> Excel reporting system for a consulting practice — **120 engagements · €38.6M pipeline · 10 European markets · FY2025**
 
-A simulated portfolio of **120 consulting engagements**, **10 European markets**, **5 client segments** and **€36M+ expected revenue** for FY2025. The workbook delivers the operational deliverables a junior commercial-ops / business-analyst role is expected to own: dashboards, financial reporting, pipeline tracking, data-quality governance, and an automation backlog.
+[![Download the workbook](https://img.shields.io/badge/⬇_Download_the_workbook-.xlsx_63_KB-2ea44f?style=for-the-badge)](https://github.com/tran23qi/Commercial-Operations-Dashboard/raw/main/Commercial_Operations_Dashboard.xlsx)
 
-## 📊 What's in the workbook
+---
 
-| Sheet | Purpose |
-|-------|---------|
-| **Cover** | Executive summary and navigation |
-| **Dataset** | 120 simulated projects (Excel table `tblProjects`) |
-| **Dashboard** | Revenue, cost, margin, status, region & segment KPIs |
-| **Financial Reporting** | Budget vs actual, revenue/cost/margin variance, monthly + quarterly |
-| **Pipeline** | Weighted pipeline, forecast close, delayed & at-risk list |
-| **Data Quality** | Issue mix, owner DQ scorecard, % clean records |
-| **Issue Log** | 7 operational pain points with root cause, impact, action |
-| **Governance** | Weekly operating rhythm + 3 process improvements |
-| **Automation** | 7 Excel / Power Query / Power Automate / Python / GenAI ideas |
-| **Insights & CV** | 5 business insights, 3 CV bullets, 60-second pitch |
-| **Formula Reference** | Excel formulas + SQL equivalents side by side |
+## 🔍 What it found
 
-## 🛠️ Tools demonstrated
+**🔴 20% of the book destroys all the margin the rest earns.**
+Delayed and At-Risk work — 24 projects — burns **€2.79M** of margin on €2.49M of revenue. Completed work runs **+36.6%**.
 
-Excel · Power Query · Power BI (concept) · Power Automate (concept) · SQL · Python (pandas) · GenAI for reporting commentary.
+**⚠️ The headline margin is an artefact.**
+Blended margin reads **−5.2%**, but 32 Pipeline projects carry €0 actual and 38 Active projects book cost ahead of revenue. Margin is reported by status instead.
 
-## 🎯 Skills demonstrated
+**🌍 The biggest region is the least profitable.**
+Nordics: €16.3M expected at **−11.8%**. France: €2.5M at **+22.2%**.
 
-- Commercial operations governance
-- Financial reporting (budget vs actual, variance analysis)
-- Pipeline & forecast tracking
-- Data quality monitoring
-- Stakeholder reporting & self-service enablement
-- Process improvement & automation design
+**👤 Risk and data quality sit with specific people.**
+Three owners hold **57%** of at-risk value. Owner data-quality issue rates run from **0% to 57%**.
 
-## 🚀 How to use
+---
 
-1. [Download the workbook](https://github.com/tran23qi/Commercial-Operations-Dashboard/raw/main/Commercial_Operations_Dashboard.xlsx) (.xlsx, 63 KB)..
-2. Start at the **Cover** sheet, then explore the dashboards.
-3. All sheets read from **Dataset** via `SUMIFS` / `COUNTIFS` — change a value and the views recalculate.
+## 🛠️ Fix list
 
-## 📝 License
+| # | Action |
+|---|---|
+| 1 | Report margin **by status**, not blended |
+| 2 | Weekly at-risk review **by owner**, not portfolio-wide |
+| 3 | Monthly finance reconciliation on **Missing Actuals** — the largest issue type |
 
-Sample/illustrative project. No real data is used.
+---
+
+## 📂 Workbook
+
+`Dataset` → `Dashboard` · `Financial Reporting` · `Pipeline` · `Data Quality` · `Issue Log` · `Governance` · `Automation` · `Insights` · `Formula Reference`
+
+Every sheet reads from **`Dataset`** via `SUMIFS` / `COUNTIFS` — change one value and all views recalculate.
+**`Formula Reference`** shows each Excel formula next to its SQL equivalent.
+
+---
+
+📝 Simulated data. No real client information.
